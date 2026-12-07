@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaşar Barber — Online Randevu</title>
+  <meta name="description" content="Yaşar Barber için online randevu alın: hizmet, usta, tarih ve saat seçin." />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div id="booking" class="page-booking">
+    <div class="container pt">
+      <a href="index.html" class="banner compact" aria-label="Ana sayfa">
+        <div class="banner-inner"><span class="banner-word" aria-hidden="true">YAŞAR</span></div>
+        <div class="barber-pole"></div>
+      </a>
+
+      <div class="brand-row">
+        <a href="index.html" class="brand-logo">YB</a>
+        <div>
+          <p class="eyebrow">Online Randevu</p>
+          <p class="brand-name">Yaşar Barber</p>
+        </div>
+      </div>
+
+      <div class="progress">
+        <div class="progress-top"><span>Randevu adımı</span><span id="step-count">1/3</span></div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+        <ol class="steps" id="steps"></ol>
+      </div>
+    </div>
+
+    <div class="container layout">
+      <main>
+        <div id="error" class="alert hidden" role="alert"></div>
+        <div id="step-content"></div>
+      </main>
+      <aside class="sidebar">
+        <div class="sticky"><div class="summary" id="summary"></div></div>
+      </aside>
+    </div>
+
+    <div class="bottom-bar">
+      <div class="bottom-inner">
+        <button class="back-btn hidden" id="back-btn" aria-label="Geri"></button>
+        <div class="bottom-info" id="bottom-info"></div>
+        <button class="btn btn-dark" id="next-btn" disabled>Devam et</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="success" class="success-wrap hidden"></div>
+
+  <script type="module" src="js/randevu.js"></script>
+</body>
+</html>

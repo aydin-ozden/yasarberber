@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaşar Barber — Randevumu Yönet</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="container pt">
+    <a href="index.html" class="banner compact" aria-label="Ana sayfa">
+      <div class="banner-inner"><span class="banner-word" aria-hidden="true">YAŞAR</span></div>
+      <div class="barber-pole"></div>
+    </a>
+  </div>
+
+  <div class="narrow">
+    <a href="index.html" class="back-link" data-icon="arrow-left">Ana sayfa</a>
+    <h1 class="title-lg" style="margin-top:12px">Randevumu Yönet</h1>
+    <p class="sub">Randevu kodunuz ve telefon numaranızla randevunuzu görüntüleyin veya iptal edin.</p>
+
+    <form id="lookup" class="stack">
+      <input class="field code-input" name="code" placeholder="RANDEVU KODU" maxlength="6" required />
+      <input class="field" name="phone" placeholder="05XX XXX XX XX" inputmode="tel" required />
+      <button type="submit" class="btn btn-dark btn-block" id="lookup-btn">Randevuyu Bul</button>
+    </form>
+
+    <div id="error" class="alert hidden" role="alert" style="margin-top:16px"></div>
+    <div id="result"></div>
+  </div>
+
+  <footer id="footer"></footer>
+
+  <script type="module" src="js/randevum.js"></script>
+</body>
+</html>

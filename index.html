@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaşar Barber — Erkek Kuaförü | Online Randevu</title>
+  <meta name="description" content="Yaşar Barber, Konuralp / Düzce erkek kuaförü. Saç kesimi, sakal tasarımı ve bakım hizmetleri için online randevu alın." />
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-home">
+
+  <div class="container pt">
+    <div class="banner">
+      <div class="banner-inner">
+        <span class="banner-word" aria-hidden="true">YAŞAR</span>
+        <span class="banner-sub" data-icon="scissors">BARBER</span>
+      </div>
+      <div class="barber-pole"></div>
+    </div>
+  </div>
+
+  <div class="container layout">
+    <main>
+      <!-- Giriş -->
+      <section class="section reveal">
+        <p class="eyebrow">Erkek Kuaförü</p>
+        <h1 class="title-xl">Yaşar <em>Barber</em></h1>
+        <div data-open-badge class="mt-16"></div>
+        <a class="link-strong js-directions" target="_blank" rel="noreferrer" data-icon="navigation">Yol tarifi</a>
+        <p class="lead">
+          Klasik berber geleneğini modern kesimlerle buluşturuyoruz. Sıra beklemeden, dilediğiniz ustayı ve saati
+          seçerek birkaç saniyede online randevunuzu oluşturun.
+        </p>
+        <div class="actions">
+          <a class="btn btn-dark" href="randevu.html" data-icon="calendar-check">Randevu Al</a>
+          <a class="btn btn-outline js-phone-link" data-icon="phone">Hemen Ara</a>
+        </div>
+      </section>
+
+      <!-- 01 Hizmetler -->
+      <section id="hizmetler" class="section reveal">
+        <div class="section-title"><span class="num">01</span><h2>Hizmetler</h2></div>
+        <div class="chips no-scrollbar" id="cat-chips"></div>
+        <div class="grid-2" id="service-list"></div>
+        <button class="btn-more" id="toggle-all"></button>
+      </section>
+
+      <!-- 02 Saatler -->
+      <section id="saatler" class="section reveal">
+        <div class="section-title"><span class="num">02</span><h2>Saatler</h2></div>
+        <div data-open-badge class="mb-16"></div>
+        <div class="card table" id="hours"></div>
+      </section>
+
+      <!-- 03 Konum -->
+      <section id="konum" class="section reveal">
+        <div class="section-title"><span class="num">03</span><h2>Konum</h2></div>
+        <div class="card map-card">
+          <iframe id="map" class="map" title="Yaşar Barber konum" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="map-foot">
+            <p><span data-icon="map-pin"></span><span class="js-address"></span></p>
+            <a class="btn btn-outline btn-sm js-directions" target="_blank" rel="noreferrer" data-icon="navigation">Yol tarifi al</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 04 Ustalar -->
+      <section id="ekip" class="section reveal">
+        <div class="section-title"><span class="num">04</span><h2>Ustalarımız</h2></div>
+        <div class="grid-2" id="team"></div>
+      </section>
+    </main>
+
+    <aside class="sidebar">
+      <div class="sticky">
+        <div class="card card-pad card-raised">
+          <p class="book-name">Yaşar Barber</p>
+          <div data-open-badge style="margin-top:8px"></div>
+          <a class="btn btn-dark btn-block" href="randevu.html" style="margin-top:20px" data-icon="calendar-check">Randevu Al</a>
+          <a class="small-link" href="randevum.html">Randevumu görüntüle / iptal et</a>
+        </div>
+        <div data-insta-card></div>
+        <div data-contact-card></div>
+      </div>
+    </aside>
+  </div>
+
+  <div class="container mobile-only">
+    <div class="mobile-cards">
+      <div data-insta-card></div>
+      <div data-contact-card></div>
+    </div>
+  </div>
+
+  <footer id="footer"></footer>
+
+  <div class="mobile-bar">
+    <a class="btn btn-dark" href="randevu.html" data-icon="calendar-check">Online Randevu Al</a>
+  </div>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

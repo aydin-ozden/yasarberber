@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex" />
+  <title>Yaşar Barber — Yönetim Paneli</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Giriş -->
+  <div class="login-wrap" id="login-view">
+    <form class="login" id="login-form">
+      <div class="brand-logo" data-icon="lock"></div>
+      <h1 class="title-md">Yönetim Paneli</h1>
+      <p class="sub">Yaşar Barber randevuları</p>
+      <input class="field" type="password" name="password" placeholder="Şifre" autofocus required />
+      <p class="err hidden" id="login-error"></p>
+      <button type="submit" class="btn btn-dark btn-block" id="login-btn">Giriş yap</button>
+      <a href="index.html" class="small-link">Siteye dön</a>
+    </form>
+  </div>
+
+  <!-- Panel -->
+  <div class="admin hidden" id="panel-view">
+    <header class="admin-head">
+      <div>
+        <p class="eyebrow">Yönetim</p>
+        <h1 class="title-md">Randevular</h1>
+      </div>
+      <div class="btns">
+        <button class="btn btn-outline btn-sm" id="refresh" data-icon="refresh">Yenile</button>
+        <button class="btn btn-ghost btn-sm" id="logout" data-icon="logout">Çıkış</button>
+      </div>
+    </header>
+
+    <div class="toolbar">
+      <div class="seg" id="mode">
+        <button data-mode="day" class="active">Günlük</button>
+        <button data-mode="upcoming">Tüm yaklaşan</button>
+      </div>
+      <div class="seg" id="barber-filter"></div>
+    </div>
+
+    <div class="date-nav" id="date-nav">
+      <button class="sq" id="prev-day" aria-label="Önceki gün" data-icon="chevron-left"></button>
+      <input type="date" id="date" />
+      <button class="sq" id="next-day" aria-label="Sonraki gün" data-icon="chevron-right"></button>
+      <span class="date-label" id="date-label"></span>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><p>Aktif randevu</p><b id="stat-active">0</b></div>
+      <div class="stat"><p>Beklenen ciro</p><b id="stat-total">0 TL</b></div>
+      <div class="stat third"><p>İptal</p><b id="stat-cancelled">0</b></div>
+    </div>
+
+    <p class="err hidden" id="panel-error"></p>
+    <div class="appts" id="appts"></div>
+  </div>
+
+  <script type="module" src="js/admin.js"></script>
+</body>
+</html>
